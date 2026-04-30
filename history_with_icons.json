@@ -1,0 +1,29 @@
+[
+    {
+        "date": "2026-05-01",
+        "author": "northwindapps",
+        "symbol": "export",
+        "type": "func",
+        "icon": "Insect.png",
+        "animal": "Insect",
+        "icon_path": "Animals-Icons-Set\\Animals Icons Set\\Animals_png_small\\Insect.png"
+    },
+    {
+        "date": "2026-05-01",
+        "author": "northwindapps",
+        "symbol": "Sheet",
+        "type": "class",
+        "icon": "Whale.png",
+        "animal": "Whale",
+        "icon_path": "Animals-Icons-Set\\Animals Icons Set\\Animals_png_small\\Whale.png"
+    },
+    {
+        "date": "2026-05-01",
+        "author": "northwindapps",
+        "symbol": "sheetGenerator",
+        "type": "func",
+        "icon": "Rhinoceros.png",
+        "animal": "Rhinoceros",
+        "icon_path": "Animals-Icons-Set\\Animals Icons Set\\Animals_png_small\\Rhinoceros.png"
+    }
+]

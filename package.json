@@ -1,0 +1,50 @@
+{
+  "name": "code-genealogy",
+  "displayName": "Code Genealogy",
+  "description": "Show code history with animal icons",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.70.0" 
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js", 
+  "categories": [
+    "Other"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "code-genealogy-explorer",
+          "title": "Code Genealogy",
+          "icon": "$(history)"
+        }
+      ]
+    },
+    "views": {
+      "code-genealogy-explorer": [
+        {
+          "id": "animalHistoryView",
+          "name": "Animal History (Family Tree)"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "code-genealogy.refreshEntry",
+        "title": "Refresh",
+        "icon": "$(refresh)"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.70.0",
+    "@types/node": "16.x",
+    "typescript": "^4.7.4"
+  }
+}

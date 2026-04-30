@@ -1,0 +1,8 @@
+# Set default behavior to automatically normalize line endings.
+* text=auto
+
+# let git know that swift func and class definitions
+*.swift diff=swift
+
+# binary files
+*.png binary
